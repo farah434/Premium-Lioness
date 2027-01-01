@@ -1,0 +1,247 @@
+{
+ "stage2": {
+  "blender": "5.0.1",
+  "bones": 85,
+  "actions": 17,
+  "rest_hash": "7911d5e9a589",
+  "keys_hash": "911f11582f8d",
+  "verts": 41007,
+  "faces": 40766,
+  "boundary_edges": 0,
+  "non_manifold_non_boundary": 0,
+  "unweighted": 0,
+  "max_influences": 4,
+  "bad_weight_sum": 0,
+  "fur_strands": 439099,
+  "missing_images": [],
+  "fur_gap_rest_mm_p99": 3.86,
+  "actions_detail": {
+   "Lioness_Get_Up": {
+    "head_edges_over_stretched_pct": 0.01,
+    "fur_gap_mm_p99": 215.94,
+    "fur_gap_mm_max": 310.7
+   },
+   "Lioness_Grooming": {
+    "head_edges_over_stretched_pct": 2.56,
+    "fur_gap_mm_p99": 260.96,
+    "fur_gap_mm_max": 292.7
+   },
+   "Lioness_Head_Lowering": {
+    "head_edges_over_stretched_pct": 0.15,
+    "fur_gap_mm_p99": 302.42,
+    "fur_gap_mm_max": 339.6
+   },
+   "Lioness_Head_Turn": {
+    "head_edges_over_stretched_pct": 0.13,
+    "fur_gap_mm_p99": 178.95,
+    "fur_gap_mm_max": 211.8
+   },
+   "Lioness_Idle_Breathing": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 51.01,
+    "fur_gap_mm_max": 69.5
+   },
+   "Lioness_Idle_Standing": {
+    "head_edges_over_stretched_pct": 0.74,
+    "fur_gap_mm_p99": 61.92,
+    "fur_gap_mm_max": 159.0
+   },
+   "Lioness_Lie_Down": {
+    "head_edges_over_stretched_pct": 0.01,
+    "fur_gap_mm_p99": 215.94,
+    "fur_gap_mm_max": 310.7
+   },
+   "Lioness_Look_Around": {
+    "head_edges_over_stretched_pct": 0.12,
+    "fur_gap_mm_p99": 144.06,
+    "fur_gap_mm_max": 175.9
+   },
+   "Lioness_Run": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 286.3,
+    "fur_gap_mm_max": 316.9
+   },
+   "Lioness_Sit_Down": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 160.79,
+    "fur_gap_mm_max": 292.6
+   },
+   "Lioness_Sitting_Idle": {
+    "head_edges_over_stretched_pct": 2.45,
+    "fur_gap_mm_p99": 162.27,
+    "fur_gap_mm_max": 294.4
+   },
+   "Lioness_Slow_Walk": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 142.19,
+    "fur_gap_mm_max": 182.6
+   },
+   "Lioness_Standing_Transition": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 128.08,
+    "fur_gap_mm_max": 185.0
+   },
+   "Lioness_Tail_Movement": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 72.34,
+    "fur_gap_mm_max": 164.0
+   },
+   "Lioness_Turn_Left": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 1003.93,
+    "fur_gap_mm_max": 1054.3
+   },
+   "Lioness_Turn_Right": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 1006.46,
+    "fur_gap_mm_max": 1054.7
+   },
+   "Lioness_Walk": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 173.44,
+    "fur_gap_mm_max": 206.7
+   }
+  },
+  "test_poses": {
+   "jaw10": {
+    "head_edges_over_stretched_pct": 1.83,
+    "fur_gap_mm_p99": 15.47
+   },
+   "jaw20": {
+    "head_edges_over_stretched_pct": 2.61,
+    "fur_gap_mm_p99": 19.89
+   },
+   "jaw30": {
+    "head_edges_over_stretched_pct": 3.06,
+    "fur_gap_mm_p99": 21.99
+   },
+   "blink": {
+    "head_edges_over_stretched_pct": 2.55,
+    "fur_gap_mm_p99": 3.18
+   }
+  }
+ },
+ "stage3": {
+  "blender": "5.0.1",
+  "bones": 85,
+  "actions": 17,
+  "rest_hash": "7911d5e9a589",
+  "keys_hash": "911f11582f8d",
+  "verts": 46184,
+  "faces": 47646,
+  "boundary_edges": 739,
+  "non_manifold_non_boundary": 1,
+  "unweighted": 0,
+  "max_influences": 4,
+  "bad_weight_sum": 0,
+  "fur_strands": 452823,
+  "missing_images": [],
+  "fur_gap_rest_mm_p99": 3.23,
+  "actions_detail": {
+   "Lioness_Get_Up": {
+    "head_edges_over_stretched_pct": 0.01,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.7
+   },
+   "Lioness_Grooming": {
+    "head_edges_over_stretched_pct": 0.72,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.7
+   },
+   "Lioness_Head_Lowering": {
+    "head_edges_over_stretched_pct": 0.13,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.6
+   },
+   "Lioness_Head_Turn": {
+    "head_edges_over_stretched_pct": 0.11,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.6
+   },
+   "Lioness_Idle_Breathing": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.22,
+    "fur_gap_mm_max": 5.6
+   },
+   "Lioness_Idle_Standing": {
+    "head_edges_over_stretched_pct": 0.89,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.8
+   },
+   "Lioness_Lie_Down": {
+    "head_edges_over_stretched_pct": 0.01,
+    "fur_gap_mm_p99": 3.22,
+    "fur_gap_mm_max": 5.6
+   },
+   "Lioness_Look_Around": {
+    "head_edges_over_stretched_pct": 0.1,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.6
+   },
+   "Lioness_Run": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 6.0
+   },
+   "Lioness_Sit_Down": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.22,
+    "fur_gap_mm_max": 5.6
+   },
+   "Lioness_Sitting_Idle": {
+    "head_edges_over_stretched_pct": 2.91,
+    "fur_gap_mm_p99": 3.22,
+    "fur_gap_mm_max": 5.6
+   },
+   "Lioness_Slow_Walk": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.8
+   },
+   "Lioness_Standing_Transition": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.24,
+    "fur_gap_mm_max": 5.7
+   },
+   "Lioness_Tail_Movement": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 6.0
+   },
+   "Lioness_Turn_Left": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.27,
+    "fur_gap_mm_max": 5.7
+   },
+   "Lioness_Turn_Right": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.7
+   },
+   "Lioness_Walk": {
+    "head_edges_over_stretched_pct": 0,
+    "fur_gap_mm_p99": 3.23,
+    "fur_gap_mm_max": 5.9
+   }
+  },
+  "test_poses": {
+   "jaw10": {
+    "head_edges_over_stretched_pct": 0.4,
+    "fur_gap_mm_p99": 3.22
+   },
+   "jaw20": {
+    "head_edges_over_stretched_pct": 0.61,
+    "fur_gap_mm_p99": 3.22
+   },
+   "jaw30": {
+    "head_edges_over_stretched_pct": 0.74,
+    "fur_gap_mm_p99": 3.22
+   },
+   "blink": {
+    "head_edges_over_stretched_pct": 3.01,
+    "fur_gap_mm_p99": 3.22
+   }
+  }
+ },
+ "rig_and_keys_identical": true
+}
